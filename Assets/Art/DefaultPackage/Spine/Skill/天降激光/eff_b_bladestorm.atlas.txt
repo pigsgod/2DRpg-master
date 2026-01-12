@@ -1,0 +1,125 @@
+
+eff_b_bladestorm.png
+size: 294,679
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dian
+  rotate: false
+  xy: 160, 60
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: -1
+effect/dian01
+  rotate: false
+  xy: 198, 214
+  size: 48, 48
+  orig: 57, 57
+  offset: 5, 5
+  index: -1
+effect/dilie
+  rotate: false
+  xy: 2, 62
+  size: 120, 61
+  orig: 122, 61
+  offset: 0, 0
+  index: -1
+effect/guang
+  rotate: false
+  xy: 121, 3
+  size: 104, 55
+  orig: 122, 61
+  offset: 7, 3
+  index: -1
+effect/guang_01
+  rotate: false
+  xy: 2, 125
+  size: 156, 60
+  orig: 247, 76
+  offset: 90, 5
+  index: -1
+effect/guang_02
+  rotate: false
+  xy: 2, 264
+  size: 219, 75
+  orig: 247, 76
+  offset: 27, 0
+  index: -1
+effect/guang_03
+  rotate: false
+  xy: 2, 603
+  size: 246, 74
+  orig: 247, 76
+  offset: 0, 0
+  index: -1
+effect/guang_04
+  rotate: false
+  xy: 2, 528
+  size: 246, 73
+  orig: 247, 76
+  offset: 0, 0
+  index: -1
+effect/guang_05
+  rotate: false
+  xy: 2, 453
+  size: 246, 73
+  orig: 247, 76
+  offset: 0, 2
+  index: -1
+effect/guang_06
+  rotate: false
+  xy: 2, 380
+  size: 246, 71
+  orig: 247, 76
+  offset: 0, 2
+  index: -1
+effect/guang_07
+  rotate: true
+  xy: 250, 431
+  size: 246, 42
+  orig: 247, 76
+  offset: 0, 20
+  index: -1
+effect/guang_08
+  rotate: true
+  xy: 250, 184
+  size: 245, 42
+  orig: 247, 76
+  offset: 0, 19
+  index: -1
+effect/guang_09
+  rotate: false
+  xy: 2, 341
+  size: 246, 37
+  orig: 247, 76
+  offset: 0, 17
+  index: -1
+effect/guang_10
+  rotate: false
+  xy: 2, 226
+  size: 194, 36
+  orig: 247, 76
+  offset: 31, 17
+  index: -1
+effect/guang_11
+  rotate: false
+  xy: 2, 187
+  size: 191, 37
+  orig: 247, 76
+  offset: 32, 17
+  index: -1
+effect/guang_12
+  rotate: false
+  xy: 2, 187
+  size: 191, 37
+  orig: 247, 76
+  offset: 32, 17
+  index: -1
+effect/yuan
+  rotate: false
+  xy: 2, 2
+  size: 117, 58
+  orig: 122, 61
+  offset: 3, 1
+  index: -1

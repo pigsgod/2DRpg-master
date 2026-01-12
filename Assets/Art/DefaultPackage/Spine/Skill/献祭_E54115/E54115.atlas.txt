@@ -1,0 +1,90 @@
+
+E54115.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A_bagua
+  rotate: false
+  xy: 774, 227
+  size: 246, 246
+  orig: 256, 256
+  offset: 5, 5
+  index: -1
+A_fire_zhao_00000
+  rotate: true
+  xy: 2, 184
+  size: 286, 255
+  orig: 355, 355
+  offset: 31, 42
+  index: -1
+A_fire_zhao_00001
+  rotate: true
+  xy: 259, 185
+  size: 285, 255
+  orig: 355, 355
+  offset: 31, 42
+  index: -1
+A_fire_zhao_00002
+  rotate: false
+  xy: 289, 475
+  size: 285, 256
+  orig: 355, 355
+  offset: 31, 41
+  index: -1
+A_fire_zhao_00003
+  rotate: false
+  xy: 2, 733
+  size: 286, 258
+  orig: 355, 355
+  offset: 30, 39
+  index: -1
+A_fire_zhao_00004
+  rotate: false
+  xy: 290, 733
+  size: 285, 258
+  orig: 355, 355
+  offset: 31, 39
+  index: -1
+A_fire_zhao_00005
+  rotate: false
+  xy: 2, 472
+  size: 285, 259
+  orig: 355, 355
+  offset: 32, 38
+  index: -1
+A_fire_zhao_00006
+  rotate: false
+  xy: 576, 475
+  size: 284, 256
+  orig: 355, 355
+  offset: 32, 41
+  index: -1
+A_fire_zhao_00007
+  rotate: false
+  xy: 577, 734
+  size: 284, 257
+  orig: 355, 355
+  offset: 32, 40
+  index: -1
+A_fire_zhao_00008
+  rotate: true
+  xy: 516, 188
+  size: 285, 256
+  orig: 355, 355
+  offset: 31, 41
+  index: -1
+A_glow_orange_small
+  rotate: false
+  xy: 180, 131
+  size: 50, 51
+  orig: 64, 64
+  offset: 7, 6
+  index: -1
+A_juji
+  rotate: false
+  xy: 2, 2
+  size: 176, 180
+  orig: 256, 256
+  offset: 32, 32
+  index: -1

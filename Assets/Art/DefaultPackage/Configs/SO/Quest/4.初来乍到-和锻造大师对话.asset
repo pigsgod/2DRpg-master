@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 824e6e463688e3648bf95ef25461d316, type: 3}
+  m_Name: "4.\u521D\u6765\u4E4D\u5230-\u548C\u953B\u9020\u5927\u5E08\u5BF9\u8BDD"
+  m_EditorClassIdentifier: 
+  questId: 4
+  questName: "\u5BF9\u8BDD-\u53BB\u627E\u953B\u9020\u5927\u5E08"
+  startQuestDesc: "\u521D\u6765\u4E4D\u5230\u7684,\u4F60\u53BB\u627E<color=\"red\">\u953B\u9020\u5927\u5E08</color>\u8C08\u8C08\u5427"
+  questType: 1
+  itemRewardStructs:
+  - inventoryItem: {fileID: 11400000, guid: 1ea88ed7f4e3fbc488c51166feb004ee, type: 2}
+    count: 5000
+  - inventoryItem: {fileID: 11400000, guid: 3f7c5c2d13f069d4986b9ba8f36d10ee, type: 2}
+    count: 200
+  - inventoryItem: {fileID: 11400000, guid: 0c79381db483b6446b8f2ed866a50d08, type: 2}
+    count: 100
+  questEventConfigs:
+  - questEventName: "\u953B\u9020\u5927\u5E08"
+    questEventCount: 1
+  collectItems: []
+  replyPeople: {fileID: 11400000, guid: af9529216915d904ab5c7c8e9919ef79, type: 2}
+  manualQuestDesc: "\u5F15\u8DEF\u4EBA\u8BA9\u4F60\u627E<color=\"red\">\u953B\u9020\u5927\u5E08</color>\u8C08\u8C08"
+  replyQuestDesc: "\u6211\u662F\u953B\u9020\u5927\u5E08,\u4F60\u597D,\u6B22\u8FCE\u4F60\u7684\u5230\u6765,\u8FD9\u662F\u7ED9\u4E88\u4F60\u7684\u5956\u52B1!"
+  repetitionCount: 3

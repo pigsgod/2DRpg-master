@@ -1,0 +1,76 @@
+
+E53009.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiyihuoqiu_00
+  rotate: false
+  xy: 665, 7
+  size: 326, 163
+  orig: 421, 241
+  offset: 56, 34
+  index: -1
+xiyihuoqiu_02
+  rotate: true
+  xy: 829, 184
+  size: 320, 163
+  orig: 421, 241
+  offset: 62, 35
+  index: -1
+xiyihuoqiu_04
+  rotate: false
+  xy: 993, 19
+  size: 319, 163
+  orig: 421, 241
+  offset: 63, 33
+  index: -1
+xiyihuoqiu_06
+  rotate: true
+  xy: 491, 172
+  size: 332, 173
+  orig: 421, 241
+  offset: 50, 29
+  index: -1
+xiyihuoqiu_08
+  rotate: true
+  xy: 329, 169
+  size: 335, 160
+  orig: 421, 241
+  offset: 47, 39
+  index: -1
+xiyihuoqiu_10
+  rotate: true
+  xy: 2, 168
+  size: 336, 160
+  orig: 421, 241
+  offset: 46, 40
+  index: -1
+xiyihuoqiu_12
+  rotate: true
+  xy: 666, 175
+  size: 329, 161
+  orig: 421, 241
+  offset: 53, 31
+  index: -1
+xiyihuoqiu_14
+  rotate: false
+  xy: 2, 2
+  size: 329, 164
+  orig: 421, 241
+  offset: 53, 35
+  index: -1
+xiyihuoqiu_16
+  rotate: true
+  xy: 164, 169
+  size: 335, 163
+  orig: 421, 241
+  offset: 47, 34
+  index: -1
+xiyihuoqiu_18
+  rotate: false
+  xy: 333, 4
+  size: 330, 163
+  orig: 421, 241
+  offset: 52, 35
+  index: -1

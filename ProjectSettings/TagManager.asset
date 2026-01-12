@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Obstacle
+  - Missile
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Enemy
+  - UIModel
+  - Player
+  - WorldCanvas
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 1125057367
+    locked: 0
+  - name: Map
+    uniqueID: 722118195
+    locked: 0
+  - name: Effect
+    uniqueID: 3236260667
+    locked: 0
+  - name: Enemy
+    uniqueID: 3192207681
+    locked: 0
+  - name: UI
+    uniqueID: 3237858937
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Skill
+    uniqueID: 3314088579
+    locked: 0
+  - name: GameLayer
+    uniqueID: 3381984011
+    locked: 0

@@ -1,0 +1,90 @@
+
+E54069.png
+size: 2048,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk_01/zidan_p/zidan_p_000
+  rotate: false
+  xy: 372, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_001
+  rotate: false
+  xy: 494, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_002
+  rotate: false
+  xy: 126, 2
+  size: 121, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_003
+  rotate: false
+  xy: 616, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_004
+  rotate: false
+  xy: 738, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_005
+  rotate: false
+  xy: 860, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_006
+  rotate: false
+  xy: 982, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_007
+  rotate: false
+  xy: 2, 2
+  size: 122, 120
+  orig: 600, 600
+  offset: 239, 240
+  index: -1
+atk_01/zidan_p/zidan_p_008
+  rotate: false
+  xy: 1104, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_009
+  rotate: false
+  xy: 1226, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_010
+  rotate: false
+  xy: 249, 2
+  size: 121, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1
+atk_01/zidan_p/zidan_p_011
+  rotate: false
+  xy: 1348, 2
+  size: 120, 120
+  orig: 600, 600
+  offset: 240, 240
+  index: -1

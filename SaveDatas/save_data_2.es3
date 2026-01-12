@@ -1,0 +1,4448 @@
+{
+	"PlayerBaseInfoData" : {
+		"__type" : "XiaoBei.Entity.Player.PlayerBaseInfoData,Assembly-CSharp",
+		"value" : {
+			"playerName" : "小北3",
+			"modelJson" : "{\"Body\":\"Common.Basic.Body.HumanPants#FFC878FF\",\"Ears\":null,\"Hair\":\"Common.Basic.Hair.Type15 [HideEars]#963200FF\",\"Beard\":\"Common.Basic.Beard.Type6#963200FF\",\"Helmet\":null,\"Armor\":\",,,,,,,,\",\"Backpack\":null,\"Shield\":null,\"WeaponType\":\"Bow\",\"Expression\":\"Default\",\"HideEars\":\"True\",\"CropHair\":\"False\",\"Makeup\":null,\"Mask\":null,\"Earrings\":null,\"Bow\":null,\"Expression.Default.Eyebrows\":\"Common.Basic.Eyebrows.Default\",\"Expression.Default.Eyes\":\"Common.Basic.Eyes.Boy#00C8FFFF\",\"Expression.Default.EyesColor\":\"#00C8FFFF\",\"Expression.Default.Mouth\":\"Common.Basic.Mouth.Default\",\"Expression.Angry.Eyebrows\":\"Common.Emoji.Eyebrows.AngryEyebrows\",\"Expression.Angry.Eyes\":\"Common.Emoji.Eyes.AngryEyes3#00C8FFFF\",\"Expression.Angry.EyesColor\":\"#00C8FFFF\",\"Expression.Angry.Mouth\":\"Common.Emoji.Mouth.AngryMouth1\",\"Expression.Dead.Eyebrows\":\"Common.Emoji.Eyebrows.DeadEyebrows1\",\"Expression.Dead.Eyes\":\"Common.Emoji.Eyes.DeadEyes4#00C8FFFF\",\"Expression.Dead.EyesColor\":\"#00C8FFFF\",\"Expression.Dead.Mouth\":\"Common.Emoji.Mouth.DeadMouth4\",\"Expression.Happy.Eyebrows\":\"Common.Emoji.Eyebrows.DeadEyebrows1\",\"Expression.Happy.Eyes\":\"Common.Emoji.Eyes.HappyEyes#00C8FFFF\",\"Expression.Happy.EyesColor\":\"#00C8FFFF\",\"Expression.Happy.Mouth\":\"Common.Basic.Mouth.Smirk\"}",
+			"level" : {
+				"value" : 1
+			},
+			"currentExp" : {
+				"value" : 0
+			},
+			"jobEnum" : 0,
+			"Runes" : [
+				null,null,null,null,null,null,null,null,null
+			],
+			"Weapon" : {
+				"id" : "Weapon_290",
+				"itemName" : "神秘弓箭",
+				"inventoryItemTypeEnum" : 0,
+				"equipPartTypeEnum" : 0,
+				"levelTypeEnum" : 6,
+				"basicAttributes" : [
+					{
+						"attributesEnum" : 7,
+						"value" : 500000,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 12,
+						"value" : 50,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 13,
+						"value" : 80,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 18,
+						"value" : 50,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 19,
+						"value" : 50,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 17,
+						"value" : 50,
+						"isPercentage" : false
+					}
+				],
+				"extraAttributes" : [
+					{
+						"attributesEnum" : 19,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 38,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 17,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 26,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 37,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 22,
+						"value" : -2,
+						"isPercentage" : false
+					}
+				],
+				"exteriorId" : "FantasyHeroes.Basic.Bow.BattleBow",
+				"useLevel" : 0,
+				"intensificationLevel" : 0,
+				"refiningLevel" : 0
+			},
+			"Helmet" : {
+				"id" : "Helmet_2",
+				"itemName" : "幻影头盔",
+				"inventoryItemTypeEnum" : 0,
+				"equipPartTypeEnum" : 1,
+				"levelTypeEnum" : 2,
+				"basicAttributes" : [
+					{
+						"attributesEnum" : 6,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 2,
+						"value" : 1,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 4,
+						"value" : -1,
+						"isPercentage" : false
+					}
+				],
+				"extraAttributes" : [
+					{
+						"attributesEnum" : 36,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 18,
+						"value" : -2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 8,
+						"value" : 1,
+						"isPercentage" : false
+					}
+				],
+				"exteriorId" : "FantasyHeroes.Basic.Armor.AdvancedWizardRobe",
+				"useLevel" : 0,
+				"intensificationLevel" : 0,
+				"refiningLevel" : 0
+			},
+			"Armor" : {
+				"id" : "Tops_5",
+				"itemName" : "暗影胸甲",
+				"inventoryItemTypeEnum" : 0,
+				"equipPartTypeEnum" : 2,
+				"levelTypeEnum" : 2,
+				"basicAttributes" : [
+					{
+						"attributesEnum" : 14,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 4,
+						"value" : -1,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 3,
+						"value" : -1,
+						"isPercentage" : false
+					}
+				],
+				"extraAttributes" : [
+					{
+						"attributesEnum" : 6,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 30,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 35,
+						"value" : 0,
+						"isPercentage" : false
+					}
+				],
+				"exteriorId" : "FantasyHeroes.Basic.Armor.BanditArmor",
+				"useLevel" : 0,
+				"intensificationLevel" : 0,
+				"refiningLevel" : 0
+			},
+			"Glove" : {
+				"id" : "Glove_1",
+				"itemName" : "寒冰手套",
+				"inventoryItemTypeEnum" : 0,
+				"equipPartTypeEnum" : 3,
+				"levelTypeEnum" : 1,
+				"basicAttributes" : [
+					{
+						"attributesEnum" : 14,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 4,
+						"value" : 0,
+						"isPercentage" : false
+					}
+				],
+				"extraAttributes" : [
+					{
+						"attributesEnum" : 0,
+						"value" : -2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 38,
+						"value" : 0,
+						"isPercentage" : false
+					}
+				],
+				"exteriorId" : "FantasyHeroes.Basic.Armor.AcornArmor [ShowEars]",
+				"useLevel" : 0,
+				"intensificationLevel" : 0,
+				"refiningLevel" : 0
+			},
+			"Ring1" : null,
+			"Ring2" : null,
+			"Belt" : {
+				"id" : "Belt_1",
+				"itemName" : "寒冰腰带",
+				"inventoryItemTypeEnum" : 0,
+				"equipPartTypeEnum" : 6,
+				"levelTypeEnum" : 3,
+				"basicAttributes" : [
+					{
+						"attributesEnum" : 0,
+						"value" : 123,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 1,
+						"value" : 45,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 5,
+						"value" : 22,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 1,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 12,
+						"value" : 1,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 5,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 14,
+						"value" : 0,
+						"isPercentage" : false
+					}
+				],
+				"extraAttributes" : [
+					{
+						"attributesEnum" : 9,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 6,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 28,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 22,
+						"value" : 0,
+						"isPercentage" : false
+					}
+				],
+				"exteriorId" : "FantasyHeroes.Basic.Armor.AcornArmor [ShowEars]",
+				"useLevel" : 0,
+				"intensificationLevel" : 0,
+				"refiningLevel" : 0
+			},
+			"Necklace" : null,
+			"Shoes" : {
+				"id" : "Shoes_5",
+				"itemName" : "魔法鞋子",
+				"inventoryItemTypeEnum" : 0,
+				"equipPartTypeEnum" : 8,
+				"levelTypeEnum" : 4,
+				"basicAttributes" : [
+					{
+						"attributesEnum" : 16,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 4,
+						"value" : -1,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 17,
+						"value" : -2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 3,
+						"value" : -2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 2,
+						"value" : 0,
+						"isPercentage" : false
+					}
+				],
+				"extraAttributes" : [
+					{
+						"attributesEnum" : 21,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 4,
+						"value" : 1,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 12,
+						"value" : 0,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 7,
+						"value" : 2,
+						"isPercentage" : false
+					},{
+						"attributesEnum" : 8,
+						"value" : -1,
+						"isPercentage" : false
+					}
+				],
+				"exteriorId" : "FantasyHeroes.Basic.Armor.BanditArmor",
+				"useLevel" : 0,
+				"intensificationLevel" : 0,
+				"refiningLevel" : 0
+			}
+		}
+	},
+	"PlayerInventoryData" : {
+		"__type" : "XiaoBei.Entity.Player.PlayerInventoryData,Assembly-CSharp",
+		"value" : {
+			"ConsumablesContainer" : [
+				{
+					"id" : "Materials_300",
+					"item" : {
+						"id" : "Materials_300",
+						"itemName" : "Materials_300",
+						"inventoryItemTypeEnum" : 1,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_301",
+					"item" : {
+						"id" : "Materials_301",
+						"itemName" : "Materials_301",
+						"inventoryItemTypeEnum" : 1,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_302",
+					"item" : {
+						"id" : "Materials_302",
+						"itemName" : "Materials_302",
+						"inventoryItemTypeEnum" : 1,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_303",
+					"item" : {
+						"id" : "Materials_303",
+						"itemName" : "Materials_303",
+						"inventoryItemTypeEnum" : 1,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_304",
+					"item" : {
+						"id" : "Materials_304",
+						"itemName" : "Materials_304",
+						"inventoryItemTypeEnum" : 1,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				}
+			],
+			"EquipContainer" : [
+				{
+					"id" : "Tops_1",
+					"item" : {
+						"id" : "Tops_1",
+						"itemName" : "暗金重型战袍",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 2,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 20,
+								"value" : 10,
+								"isPercentage" : true
+							},{
+								"attributesEnum" : 21,
+								"value" : 200,
+								"isPercentage" : true
+							},{
+								"attributesEnum" : 22,
+								"value" : 50,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 11,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 27,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 24,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 34,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 38,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AcornArmor [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Tops_2",
+					"item" : {
+						"id" : "Tops_2",
+						"itemName" : "银质披风",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 2,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 28,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 31,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AdvancedWizardRobe",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Tops_3",
+					"item" : {
+						"id" : "Tops_3",
+						"itemName" : "战士上衣",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 2,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 23,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 27,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AlchemistClothes",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Tops_4",
+					"item" : {
+						"id" : "Tops_4",
+						"itemName" : "龙鳞外套",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 2,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 4,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 26,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 37,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.ArcherTunic [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : "Helmet_1",
+					"item" : {
+						"id" : "Helmet_1",
+						"itemName" : "钢脊头盔",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 1,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 5,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 11,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AcornArmor [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : "Helmet_3",
+					"item" : {
+						"id" : "Helmet_3",
+						"itemName" : "龙鳞头盔",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 1,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 4,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 11,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 7,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 35,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 30,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AlchemistClothes",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Helmet_4",
+					"item" : {
+						"id" : "Helmet_4",
+						"itemName" : "风暴头盔",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 1,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 2,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 38,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 23,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 30,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.ArcherTunic [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Helmet_5",
+					"item" : {
+						"id" : "Helmet_5",
+						"itemName" : "碎冰头盔",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 1,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 2,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 11,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 30,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 33,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 35,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.BanditArmor",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_10",
+					"item" : {
+						"id" : "Ring_10",
+						"itemName" : "戒指10",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 14,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 1,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 23,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 9,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 26,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_11",
+					"item" : {
+						"id" : "Ring_11",
+						"itemName" : "神秘的魔戒",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 6,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 6,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 32,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 28,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_1",
+					"item" : {
+						"id" : "Ring_1",
+						"itemName" : "戒指",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 25,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 30,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 32,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_2",
+					"item" : {
+						"id" : "Ring_2",
+						"itemName" : "戒指2",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 5,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 38,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_3",
+					"item" : {
+						"id" : "Ring_3",
+						"itemName" : "戒指3",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 6,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 29,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_4",
+					"item" : {
+						"id" : "Ring_4",
+						"itemName" : "戒指4",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 38,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 17,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 23,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_5",
+					"item" : {
+						"id" : "Ring_5",
+						"itemName" : "戒指5",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 16,
+								"value" : 50,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 50,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 99,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 50,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 29,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 25,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_6",
+					"item" : {
+						"id" : "Ring_6",
+						"itemName" : "戒指6",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 9,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 23,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_7",
+					"item" : {
+						"id" : "Ring_7",
+						"itemName" : "戒指7",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 38,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 21,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 24,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 22,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_8",
+					"item" : {
+						"id" : "Ring_8",
+						"itemName" : "戒指8",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 17,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 10,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Ring_9",
+					"item" : {
+						"id" : "Ring_9",
+						"itemName" : "戒指9",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 4,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 38,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 31,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 33,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : "Glove_2",
+					"item" : {
+						"id" : "Glove_2",
+						"itemName" : "狂风手套",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 3,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 34,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AdvancedWizardRobe",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Glove_3",
+					"item" : {
+						"id" : "Glove_3",
+						"itemName" : "幻影护手",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 3,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 4,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 29,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 37,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 35,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AlchemistClothes",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Glove_4",
+					"item" : {
+						"id" : "Glove_4",
+						"itemName" : "铁甲手套",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 3,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 16,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 30,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.ArcherTunic [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Glove_5",
+					"item" : {
+						"id" : "Glove_5",
+						"itemName" : "火焰护手",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 3,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 4,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 11,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.BanditArmor",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : "Belt_2",
+					"item" : {
+						"id" : "Belt_2",
+						"itemName" : "狂风护腰",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 6,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 6,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 33,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 19,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AdvancedWizardRobe",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Belt_3",
+					"item" : {
+						"id" : "Belt_3",
+						"itemName" : "幻影腰带",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 6,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 35,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 9,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 27,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 26,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AlchemistClothes",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Belt_4",
+					"item" : {
+						"id" : "Belt_4",
+						"itemName" : "雷霆护腰",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 6,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 35,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 37,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.ArcherTunic [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Belt_5",
+					"item" : {
+						"id" : "Belt_5",
+						"itemName" : "烈焰腰带",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 6,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 35,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 36,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 37,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.BanditArmor",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Shoes_1",
+					"item" : {
+						"id" : "Shoes_1",
+						"itemName" : "寒冰战靴",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 8,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 17,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 7,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 33,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 34,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AcornArmor [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Shoes_2",
+					"item" : {
+						"id" : "Shoes_2",
+						"itemName" : "狂风护靴",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 8,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 35,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AdvancedWizardRobe",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Shoes_3",
+					"item" : {
+						"id" : "Shoes_3",
+						"itemName" : "幻影皮靴",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 8,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 33,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.AlchemistClothes",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Shoes_4",
+					"item" : {
+						"id" : "Shoes_4",
+						"itemName" : "闪光战靴",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 8,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Armor.ArcherTunic [ShowEars]",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : "Necklace_1",
+					"item" : {
+						"id" : "Necklace_1",
+						"itemName" : "项链1",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 7,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 29,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Necklace_2",
+					"item" : {
+						"id" : "Necklace_2",
+						"itemName" : "项链2",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 7,
+						"levelTypeEnum" : 5,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 8,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 24,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 27,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 34,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Necklace_3",
+					"item" : {
+						"id" : "Necklace_3",
+						"itemName" : "项链3",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 7,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 33,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Necklace_4",
+					"item" : {
+						"id" : "Necklace_4",
+						"itemName" : "项链4",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 7,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 11,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 9,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_19",
+					"item" : {
+						"id" : "Weapon_19",
+						"itemName" : "龙鳞砍刀",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 36,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 19,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 17,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.BoneWand",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_26",
+					"item" : {
+						"id" : "Weapon_26",
+						"itemName" : "暴风砍刀",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 6,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 37,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 24,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 29,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.ClericWand",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_38",
+					"item" : {
+						"id" : "Weapon_38",
+						"itemName" : "恶魔锤子",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 6,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 4,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 36,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 19,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.FireMageWand",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_46",
+					"item" : {
+						"id" : "Weapon_46",
+						"itemName" : "骑士短剑",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 15,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 5,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.HardwoodWand",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_48",
+					"item" : {
+						"id" : "Weapon_48",
+						"itemName" : "毁灭巨剑",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 8,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 5,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 9,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 23,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 11,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.HealerWand",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : "Weapon_291",
+					"item" : {
+						"id" : "Weapon_291",
+						"itemName" : "圣殿弓箭",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : 111,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 9,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Bow.BoneBow",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_292",
+					"item" : {
+						"id" : "Weapon_292",
+						"itemName" : "死亡弓箭",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 5,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 18,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 19,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 19,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 11,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 32,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Bow.BronzeBow",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_293",
+					"item" : {
+						"id" : "Weapon_293",
+						"itemName" : "恶魔弓箭",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 18,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 18,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Bow.CursedTreeBow",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_294",
+					"item" : {
+						"id" : "Weapon_294",
+						"itemName" : "战斗弓箭",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 2,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 18,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 18,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 28,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 22,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Bow.CurvedShortBow",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_295",
+					"item" : {
+						"id" : "Weapon_295",
+						"itemName" : "冰霜弓箭",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 19,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 27,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 29,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 0,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 26,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 21,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Bow.FathersBow",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_177",
+					"item" : {
+						"id" : "Weapon_177",
+						"itemName" : "封魔短剑",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 33,
+								"value" : 50,
+								"isPercentage" : true
+							},{
+								"attributesEnum" : 36,
+								"value" : 50,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 0,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 28,
+								"value" : -1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 6,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "Extensions.Patreon.MeleeWeapon1H.GunLance",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_1",
+					"item" : {
+						"id" : "Weapon_1",
+						"itemName" : "闪光巨剑",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 38,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 1,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.AdvancedShortDagger",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_2",
+					"item" : {
+						"id" : "Weapon_2",
+						"itemName" : "恶魔长剑",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 3,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 16,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 35,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 19,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 36,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 38,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 15,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.AdvancedShortSword",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_3",
+					"item" : {
+						"id" : "Weapon_3",
+						"itemName" : "破旧巨剑",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 16,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 2,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 12,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 29,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 31,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.AspenStake",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_4",
+					"item" : {
+						"id" : "Weapon_4",
+						"itemName" : "炽热砍刀",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : -2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 27,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 13,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.AssaultLance",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_5",
+					"item" : {
+						"id" : "Weapon_5",
+						"itemName" : "暗夜长矛",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 7,
+								"value" : 200,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 8,
+								"value" : 200,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 20,
+								"isPercentage" : true
+							},{
+								"attributesEnum" : 7,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 3,
+								"value" : 1,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 12,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 9,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.MeleeWeapon1H.AssaultSword",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_331",
+					"item" : {
+						"id" : "Weapon_331",
+						"itemName" : "冰霜手枪",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 18,
+								"value" : 2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 7,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 19,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 28,
+								"value" : 1,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 14,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 30,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Firearm1H.CombatPistol",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_332",
+					"item" : {
+						"id" : "Weapon_332",
+						"itemName" : "荆棘手枪",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 2,
+								"value" : -2,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 19,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 31,
+								"value" : 0,
+								"isPercentage" : false
+							},{
+								"attributesEnum" : 17,
+								"value" : 0,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Firearm1H.DoubleBarrelledShotgun",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Weapon_333",
+					"item" : {
+						"id" : "Weapon_333",
+						"itemName" : "屠夫手枪",
+						"inventoryItemTypeEnum" : 0,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							{
+								"attributesEnum" : 16,
+								"value" : 2,
+								"isPercentage" : false
+							}
+						],
+						"extraAttributes" : [
+							{
+								"attributesEnum" : 28,
+								"value" : -1,
+								"isPercentage" : false
+							}
+						],
+						"exteriorId" : "FantasyHeroes.Basic.Firearm1H.FlintlockPistol",
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				}
+			],
+			"MaterialsContainer" : [
+				{
+					"id" : "Materials_ChuanQi",
+					"item" : {
+						"id" : "Materials_ChuanQi",
+						"itemName" : "传奇结晶",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_ShiShi",
+					"item" : {
+						"id" : "Materials_ShiShi",
+						"itemName" : "史诗结晶",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 5,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_AnJin",
+					"item" : {
+						"id" : "Materials_AnJin",
+						"itemName" : "暗金宝石",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 6,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_QiangHuaShi",
+					"item" : {
+						"id" : "Materials_QiangHuaShi",
+						"itemName" : "强化石",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_JingLianShi",
+					"item" : {
+						"id" : "Materials_JingLianShi",
+						"itemName" : "精炼石",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_PuTong",
+					"item" : {
+						"id" : "Materials_PuTong",
+						"itemName" : "纯白结晶",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_LiangHao",
+					"item" : {
+						"id" : "Materials_LiangHao",
+						"itemName" : "良好结晶",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 1,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_ZhuoYue",
+					"item" : {
+						"id" : "Materials_ZhuoYue",
+						"itemName" : "卓越结晶",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 2,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_XiYou",
+					"item" : {
+						"id" : "Materials_XiYou",
+						"itemName" : "稀有结晶",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 3,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_1",
+					"item" : {
+						"id" : "Materials_1",
+						"itemName" : "松树的果实",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_10",
+					"item" : {
+						"id" : "Materials_10",
+						"itemName" : "Materials_10",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_4",
+					"item" : {
+						"id" : "Materials_4",
+						"itemName" : "Materials_4",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_5",
+					"item" : {
+						"id" : "Materials_5",
+						"itemName" : "Materials_5",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_6",
+					"item" : {
+						"id" : "Materials_6",
+						"itemName" : "Materials_6",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_7",
+					"item" : {
+						"id" : "Materials_7",
+						"itemName" : "Materials_7",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_8",
+					"item" : {
+						"id" : "Materials_8",
+						"itemName" : "Materials_8",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_9",
+					"item" : {
+						"id" : "Materials_9",
+						"itemName" : "Materials_9",
+						"inventoryItemTypeEnum" : 2,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				}
+			],
+			"QuestContainer" : [
+				{
+					"id" : "Materials_295",
+					"item" : {
+						"id" : "Materials_295",
+						"itemName" : "烤鸡",
+						"inventoryItemTypeEnum" : 3,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_296",
+					"item" : {
+						"id" : "Materials_296",
+						"itemName" : "圣诞结",
+						"inventoryItemTypeEnum" : 3,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 5,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_297",
+					"item" : {
+						"id" : "Materials_297",
+						"itemName" : "Materials_297",
+						"inventoryItemTypeEnum" : 3,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 4,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_298",
+					"item" : {
+						"id" : "Materials_298",
+						"itemName" : "Materials_298",
+						"inventoryItemTypeEnum" : 3,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Materials_299",
+					"item" : {
+						"id" : "Materials_299",
+						"itemName" : "Materials_299",
+						"inventoryItemTypeEnum" : 3,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				}
+			],
+			"RuneContainer" : [
+				{
+					"id" : "Rune_1",
+					"item" : {
+						"id" : "Rune_1",
+						"itemName" : "Lv_1物理攻击符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_10",
+					"item" : {
+						"id" : "Rune_10",
+						"itemName" : "Lv_2暴击伤害提升符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_2",
+					"item" : {
+						"id" : "Rune_2",
+						"itemName" : "Lv_1最大生命值符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_3",
+					"item" : {
+						"id" : "Rune_3",
+						"itemName" : "Lv_1魔法攻击符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_4",
+					"item" : {
+						"id" : "Rune_4",
+						"itemName" : "Lv_1暴击率提升符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_5",
+					"item" : {
+						"id" : "Rune_5",
+						"itemName" : "Lv_1暴击伤害提升符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_6",
+					"item" : {
+						"id" : "Rune_6",
+						"itemName" : "Lv_2物理攻击符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_7",
+					"item" : {
+						"id" : "Rune_7",
+						"itemName" : "Lv_2最大生命值符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_8",
+					"item" : {
+						"id" : "Rune_8",
+						"itemName" : "Lv_2魔法攻击符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : "Rune_9",
+					"item" : {
+						"id" : "Rune_9",
+						"itemName" : "Lv_2暴击率提升符文",
+						"inventoryItemTypeEnum" : 4,
+						"equipPartTypeEnum" : 0,
+						"levelTypeEnum" : 0,
+						"basicAttributes" : [
+							
+						],
+						"extraAttributes" : [
+							
+						],
+						"exteriorId" : null,
+						"useLevel" : 0,
+						"intensificationLevel" : 0,
+						"refiningLevel" : 0
+					},
+					"amount" : 1
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				}
+			]
+		}
+	}
+}

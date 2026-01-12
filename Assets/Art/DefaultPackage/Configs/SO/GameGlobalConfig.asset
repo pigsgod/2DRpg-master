@@ -1,0 +1,283 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e89b4eb078497b48b4983ba7192d3ef, type: 3}
+  m_Name: GameGlobalConfig
+  m_EditorClassIdentifier: 
+  Intensifications:
+  - level: 1
+    probability: 100
+  - level: 2
+    probability: 100
+  - level: 3
+    probability: 100
+  - level: 4
+    probability: 100
+  - level: 5
+    probability: 100
+  - level: 6
+    probability: 90
+  - level: 7
+    probability: 90
+  - level: 8
+    probability: 80
+  - level: 9
+    probability: 70
+  - level: 10
+    probability: 60
+  - level: 11
+    probability: 50
+  - level: 12
+    probability: 45
+  - level: 13
+    probability: 40
+  - level: 14
+    probability: 35
+  - level: 15
+    probability: 30
+  - level: 16
+    probability: 20
+  - level: 17
+    probability: 20
+  - level: 18
+    probability: 20
+  - level: 19
+    probability: 20
+  - level: 20
+    probability: 20
+  Refines:
+  - level: 1
+    probability: 100
+  - level: 2
+    probability: 80
+  - level: 3
+    probability: 60
+  - level: 4
+    probability: 40
+  - level: 5
+    probability: 20
+  - level: 6
+    probability: 20
+  SpecialAttributeListSo: {fileID: 11400000, guid: 2ee9233442047bb4fbd4add58ad6f2e2, type: 2}
+  LevelConfigItems:
+  - level: 1
+    needExp: 1000
+  - level: 2
+    needExp: 2000
+  - level: 3
+    needExp: 3000
+  - level: 4
+    needExp: 4000
+  - level: 5
+    needExp: 5000
+  - level: 6
+    needExp: 8000
+  - level: 7
+    needExp: 10000
+  - level: 8
+    needExp: 20000
+  - level: 9
+    needExp: 30000
+  - level: 10
+    needExp: 40000
+  - level: 11
+    needExp: 50000
+  - level: 12
+    needExp: 70000
+  - level: 13
+    needExp: 84500
+  - level: 14
+    needExp: 98000
+  - level: 15
+    needExp: 112500
+  - level: 16
+    needExp: 128000
+  - level: 17
+    needExp: 144500
+  - level: 18
+    needExp: 162000
+  - level: 19
+    needExp: 180500
+  - level: 20
+    needExp: 200000
+  - level: 21
+    needExp: 220500
+  - level: 22
+    needExp: 242000
+  - level: 23
+    needExp: 264500
+  - level: 24
+    needExp: 288000
+  - level: 25
+    needExp: 312500
+  - level: 26
+    needExp: 338000
+  - level: 27
+    needExp: 364500
+  - level: 28
+    needExp: 392000
+  - level: 29
+    needExp: 420500
+  - level: 30
+    needExp: 450000
+  - level: 31
+    needExp: 480500
+  - level: 32
+    needExp: 512000
+  - level: 33
+    needExp: 544500
+  - level: 34
+    needExp: 578000
+  - level: 35
+    needExp: 612500
+  - level: 36
+    needExp: 648000
+  - level: 37
+    needExp: 684500
+  - level: 38
+    needExp: 722000
+  - level: 39
+    needExp: 760500
+  - level: 40
+    needExp: 800000
+  - level: 41
+    needExp: 840500
+  - level: 42
+    needExp: 882000
+  - level: 43
+    needExp: 924500
+  - level: 44
+    needExp: 968000
+  - level: 45
+    needExp: 1012500
+  - level: 46
+    needExp: 1058000
+  - level: 47
+    needExp: 1104500
+  - level: 48
+    needExp: 1152000
+  - level: 49
+    needExp: 1200500
+  - level: 50
+    needExp: 1250000
+  - level: 51
+    needExp: 1300500
+  - level: 52
+    needExp: 1352000
+  - level: 53
+    needExp: 1404500
+  - level: 54
+    needExp: 1458000
+  - level: 55
+    needExp: 1512500
+  - level: 56
+    needExp: 1568000
+  - level: 57
+    needExp: 1624500
+  - level: 58
+    needExp: 1682000
+  - level: 59
+    needExp: 1740500
+  - level: 60
+    needExp: 1800000
+  - level: 61
+    needExp: 1860500
+  - level: 62
+    needExp: 1922000
+  - level: 63
+    needExp: 1984500
+  - level: 64
+    needExp: 2048000
+  - level: 65
+    needExp: 2112500
+  - level: 66
+    needExp: 2178000
+  - level: 67
+    needExp: 2244500
+  - level: 68
+    needExp: 2312000
+  - level: 69
+    needExp: 2380500
+  - level: 70
+    needExp: 2450000
+  - level: 71
+    needExp: 2520500
+  - level: 72
+    needExp: 2592000
+  - level: 73
+    needExp: 2664500
+  - level: 74
+    needExp: 2738000
+  - level: 75
+    needExp: 2812500
+  - level: 76
+    needExp: 2888000
+  - level: 77
+    needExp: 2964500
+  - level: 78
+    needExp: 3042000
+  - level: 79
+    needExp: 3120500
+  - level: 80
+    needExp: 3200000
+  - level: 81
+    needExp: 3280500
+  - level: 82
+    needExp: 3362000
+  - level: 83
+    needExp: 3444500
+  - level: 84
+    needExp: 3528000
+  - level: 85
+    needExp: 3612500
+  - level: 86
+    needExp: 3698000
+  - level: 87
+    needExp: 3784500
+  - level: 88
+    needExp: 3872000
+  - level: 89
+    needExp: 3960500
+  - level: 90
+    needExp: 4050000
+  - level: 91
+    needExp: 4140500
+  - level: 92
+    needExp: 4232000
+  - level: 93
+    needExp: 4324500
+  - level: 94
+    needExp: 4418000
+  - level: 95
+    needExp: 4512500
+  - level: 96
+    needExp: 4608000
+  - level: 97
+    needExp: 4704500
+  - level: 98
+    needExp: 4802000
+  - level: 99
+    needExp: 4900500
+  - level: 100
+    needExp: 5000000
+  RandomAllShowAttribute: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f00000020000000210000002200000023000000240000002500000026000000
+  StaffOfDharmaShowAttribute: 040000000500000006000000080000000e0000000f00000024000000
+  BowShowAttribute: 0200000003000000070000000c0000000d000000120000001300000010000000
+  GreatSwordShowAttribute: 0200000003000000070000000c0000000d0000001000000023000000
+  GunsShowAttribute: 0200000003000000070000000c0000000d000000120000001300000010000000
+  HelmetShowAttribute: 000000000100000005000000060000000200000003000000040000000b000000
+  TopsShowAttribute: 000000000100000005000000060000000200000003000000040000000c0000000e0000000b000000
+  GloveShowAttribute: 0200000003000000040000000c0000000e0000000d0000000f000000100000000700000008000000
+  BeltShowAttribute: 000000000100000005000000060000000c0000000e0000002300000024000000
+  NecklaceShowAttribute: 0200000003000000040000000c0000000d0000000e0000000f0000000700000008000000
+  RingShowAttribute: 0200000003000000040000000c0000000d0000000e0000000f000000070000000800000026000000
+  ShoesShowAttribute: 02000000030000000400000000000000050000001000000011000000
+  RuneShowAttribute: 

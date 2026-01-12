@@ -1,0 +1,48 @@
+
+E54001.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feichudg_21
+  rotate: true
+  xy: 538, 5
+  size: 237, 174
+  orig: 271, 219
+  offset: 18, 19
+  index: -1
+feichudg_22
+  rotate: true
+  xy: 714, 7
+  size: 235, 175
+  orig: 271, 219
+  offset: 20, 19
+  index: -1
+feichudg_23
+  rotate: true
+  xy: 891, 9
+  size: 233, 176
+  orig: 271, 219
+  offset: 23, 19
+  index: -1
+feichudg_24
+  rotate: true
+  xy: 183, 2
+  size: 240, 178
+  orig: 271, 219
+  offset: 16, 19
+  index: -1
+feichudg_25
+  rotate: true
+  xy: 2, 2
+  size: 240, 179
+  orig: 271, 219
+  offset: 16, 19
+  index: -1
+feichudg_26
+  rotate: true
+  xy: 363, 3
+  size: 239, 173
+  orig: 271, 219
+  offset: 16, 19
+  index: -1

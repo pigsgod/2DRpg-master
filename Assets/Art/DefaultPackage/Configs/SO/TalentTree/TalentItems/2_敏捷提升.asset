@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02da39f0847cbf045a65ad8a30f44fa8, type: 3}
+  m_Name: "2_\u654F\u6377\u63D0\u5347"
+  m_EditorClassIdentifier: 
+  talentId: 2
+  talentName: "\u654F\u6377\u63D0\u5347"
+  talentDesc: "\u6BCF\u63D0\u53471\u7EA7\u53EF\u4EE5\u63D0\u53475%\u7684\u654F\u6377"
+  talentIcon: {fileID: 21300000, guid: ac19d6b9fbdcaff42b7b5df00c0f1af3, type: 3}
+  maxLevel: 5
+  basicAttributes:
+  - valueEnum: 3
+    value: 5
+    isPercentage: 1
+  specialAttributeTermsEnums: 

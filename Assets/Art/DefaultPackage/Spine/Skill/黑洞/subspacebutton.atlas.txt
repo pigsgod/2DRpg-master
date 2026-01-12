@@ -1,0 +1,27 @@
+
+subspacebutton.png
+size: 203,127
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light
+  rotate: true
+  xy: 129, 45
+  size: 80, 72
+  orig: 80, 72
+  offset: 0, 0
+  index: -1
+pixel
+  rotate: false
+  xy: 129, 7
+  size: 40, 36
+  orig: 40, 36
+  offset: 0, 0
+  index: -1
+portal
+  rotate: false
+  xy: 2, 2
+  size: 125, 123
+  orig: 125, 123
+  offset: 0, 0
+  index: -1

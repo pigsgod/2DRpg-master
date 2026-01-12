@@ -1,0 +1,237 @@
+
+E53039.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+nezha_dzsj_00
+  rotate: true
+  xy: 778, 90
+  size: 200, 138
+  orig: 283, 215
+  offset: 45, 18
+  index: -1
+nezha_dzsj_02
+  rotate: false
+  xy: 1103, 7
+  size: 165, 126
+  orig: 283, 215
+  offset: 59, 15
+  index: -1
+nezha_dzsj_04
+  rotate: true
+  xy: 768, 292
+  size: 218, 167
+  orig: 283, 215
+  offset: 31, 13
+  index: -1
+nezha_dzsj_06
+  rotate: true
+  xy: 203, 3
+  size: 249, 178
+  orig: 283, 215
+  offset: 17, 9
+  index: -1
+nezha_dzsj_08
+  rotate: true
+  xy: 192, 254
+  size: 256, 179
+  orig: 283, 215
+  offset: 16, 9
+  index: -1
+nezha_dzsj_10
+  rotate: true
+  xy: 2, 252
+  size: 258, 188
+  orig: 283, 215
+  offset: 16, 8
+  index: -1
+nezha_dzsj_12
+  rotate: true
+  xy: 373, 259
+  size: 251, 194
+  orig: 283, 215
+  offset: 17, 9
+  index: -1
+nezha_dzsj_14
+  rotate: true
+  xy: 2, 2
+  size: 248, 199
+  orig: 283, 215
+  offset: 17, 9
+  index: -1
+nezha_dzsj_16
+  rotate: true
+  xy: 383, 11
+  size: 246, 197
+  orig: 283, 215
+  offset: 17, 9
+  index: -1
+nezha_dzsj_18
+  rotate: true
+  xy: 569, 267
+  size: 243, 197
+  orig: 283, 215
+  offset: 18, 9
+  index: -1
+nezha_dzsj_20
+  rotate: true
+  xy: 582, 31
+  size: 234, 194
+  orig: 283, 215
+  offset: 23, 11
+  index: -1
+nezha_dzsj_22
+  rotate: false
+  xy: 1248, 340
+  size: 117, 170
+  orig: 283, 215
+  offset: 80, 35
+  index: -1
+nezha_dzsj_24
+  rotate: false
+  xy: 1270, 2
+  size: 112, 159
+  orig: 283, 215
+  offset: 82, 44
+  index: -1
+nezha_dzxl_00
+  rotate: true
+  xy: 1493, 283
+  size: 104, 62
+  orig: 214, 126
+  offset: 91, 3
+  index: -1
+nezha_dzxl_02
+  rotate: true
+  xy: 1492, 62
+  size: 118, 87
+  orig: 214, 126
+  offset: 81, 3
+  index: -1
+nezha_dzxl_04
+  rotate: true
+  xy: 1392, 182
+  size: 157, 99
+  orig: 214, 126
+  offset: 42, 6
+  index: -1
+nezha_dzxl_06
+  rotate: true
+  xy: 1182, 163
+  size: 171, 107
+  orig: 214, 126
+  offset: 29, 6
+  index: -1
+nezha_dzxl_08
+  rotate: true
+  xy: 1384, 4
+  size: 162, 106
+  orig: 214, 126
+  offset: 38, 9
+  index: -1
+nezha_dzxl_10
+  rotate: true
+  xy: 1291, 168
+  size: 170, 99
+  orig: 214, 126
+  offset: 29, 15
+  index: -1
+nezha_dzxl_12
+  rotate: true
+  xy: 1367, 341
+  size: 169, 101
+  orig: 214, 126
+  offset: 30, 17
+  index: -1
+nezha_dzxl_14
+  rotate: true
+  xy: 1017, 135
+  size: 186, 102
+  orig: 214, 126
+  offset: 13, 16
+  index: -1
+nezha_dzxl_16
+  rotate: true
+  xy: 937, 323
+  size: 187, 99
+  orig: 214, 126
+  offset: 12, 16
+  index: -1
+nezha_dzxl_18
+  rotate: true
+  xy: 918, 101
+  size: 189, 97
+  orig: 214, 126
+  offset: 10, 17
+  index: -1
+nezha_dzxl_20
+  rotate: false
+  xy: 778, 6
+  size: 186, 82
+  orig: 214, 126
+  offset: 13, 21
+  index: -1
+nezha_dzxl_22
+  rotate: true
+  xy: 1091, 332
+  size: 178, 77
+  orig: 214, 126
+  offset: 21, 20
+  index: -1
+nezha_dzxl_24
+  rotate: true
+  xy: 1170, 336
+  size: 174, 76
+  orig: 214, 126
+  offset: 25, 19
+  index: -1
+nezha_dzxl_26
+  rotate: true
+  xy: 1121, 153
+  size: 177, 59
+  orig: 214, 126
+  offset: 22, 27
+  index: -1
+nezha_dzxl_28
+  rotate: true
+  xy: 1038, 324
+  size: 186, 51
+  orig: 214, 126
+  offset: 13, 31
+  index: -1
+zezha_feichu_00
+  rotate: true
+  xy: 582, 10
+  size: 19, 35
+  orig: 103, 152
+  offset: 42, 60
+  index: -1
+zezha_feichu_02
+  rotate: false
+  xy: 966, 4
+  size: 54, 95
+  orig: 103, 152
+  offset: 25, 30
+  index: -1
+zezha_feichu_04
+  rotate: false
+  xy: 1470, 389
+  size: 69, 121
+  orig: 103, 152
+  offset: 17, 17
+  index: -1
+zezha_feichu_06
+  rotate: false
+  xy: 1022, 6
+  size: 79, 127
+  orig: 103, 152
+  offset: 10, 16
+  index: -1
+zezha_feichu_08
+  rotate: true
+  xy: 1492, 13
+  size: 47, 75
+  orig: 103, 152
+  offset: 42, 36
+  index: -1

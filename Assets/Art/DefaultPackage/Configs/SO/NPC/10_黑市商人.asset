@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0aa1bc4bca55c84d95f6855fb718acb, type: 3}
+  m_Name: "10_\u9ED1\u5E02\u5546\u4EBA"
+  m_EditorClassIdentifier: 
+  npcId: 10
+  npcName: "\u9ED1\u5E02\u5546\u4EBA"
+  nameColor: {r: 0, g: 1, b: 0, a: 1}
+  npcDesc: "<\u5356\u9ED1\u8D27\u7684>"
+  descColor: {r: 1, g: 0.98583037, b: 0, a: 1}
+  npcModelJson: '{"Body":"Common.Basic.Body.HumanPants#FFC878FF","Ears":null,"Hair":"Common.Basic.Hair.Default#D65B51FF","Beard":null,"Helmet":"Common.Halloween.Armor.GrimReaperCostume","Armor":"MilitaryHeroes.Basic.Armor.Mobster
+    [ShowEars],MilitaryHeroes.Basic.Armor.Mobster [ShowEars],MilitaryHeroes.Basic.Armor.Mobster
+    [ShowEars],MilitaryHeroes.Basic.Armor.Mobster [ShowEars],MilitaryHeroes.Basic.Armor.Mobster
+    [ShowEars],MilitaryHeroes.Basic.Armor.Mobster [ShowEars],MilitaryHeroes.Basic.Armor.Mobster
+    [ShowEars],MilitaryHeroes.Basic.Armor.Mobster [ShowEars],MilitaryHeroes.Basic.Armor.Mobster
+    [ShowEars]","Backpack":null,"Shield":null,"WeaponType":"Melee1H","Expression":"Default","HideEars":"True","CropHair":"True","Makeup":null,"Mask":null,"Earrings":null,"PrimaryWeapon":null,"Expression.Default.Eyebrows":"Common.Basic.Eyebrows.Eyebrows13","Expression.Default.Eyes":"Common.Reference.Eyes.ReferenceEyesAsymmetric#68EE43FF","Expression.Default.EyesColor":"#68EE43FF","Expression.Default.Mouth":"Common.Basic.Mouth.Mouth11","Expression.Angry.Eyebrows":"Common.Emoji.Eyebrows.AngryEyebrows","Expression.Angry.Eyes":"Common.Emoji.Eyes.AngryEyes3#68EE43FF","Expression.Angry.EyesColor":"#68EE43FF","Expression.Angry.Mouth":"Common.Emoji.Mouth.AngryMouth1","Expression.Dead.Eyebrows":"Common.Emoji.Eyebrows.DeadEyebrows1","Expression.Dead.Eyes":"Common.Emoji.Eyes.DeadEyes4#68EE43FF","Expression.Dead.EyesColor":"#00C8FFFF","Expression.Dead.Mouth":"Common.Emoji.Mouth.DeadMouth4","Expression.Happy.Eyebrows":"Common.Emoji.Eyebrows.DeadEyebrows1","Expression.Happy.Eyes":"Common.Emoji.Eyes.HappyEyes#68EE43FF","Expression.Happy.EyesColor":"#68EE43FF","Expression.Happy.Mouth":"Common.Basic.Mouth.Smirk"}'
+  NpcScopeEnums: 0100000005000000
+  npcDefaultDialogueText: "\u4F60\u597D\n\u6211\u662F\u9ED1\u5E02\u5546\u4EBA,\u770B\u770B\u4F60\u9700\u8981\u4EC0\u4E48?"
+  questConfigSos: []

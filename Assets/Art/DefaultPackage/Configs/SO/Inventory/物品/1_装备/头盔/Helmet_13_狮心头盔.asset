@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a36f9f18f24e93349949a25e60ce1db2, type: 3}
+  m_Name: "Helmet_13_\u72EE\u5FC3\u5934\u76D4"
+  m_EditorClassIdentifier: 
+  id: Helmet_13
+  isEnable: 0
+  itemIcon: {fileID: 21300000, guid: 78b2a92aa1f541a4db35ad935d6d12df, type: 3}
+  itemName: "\u72EE\u5FC3\u5934\u76D4"
+  inventoryItemTypeEnum: 0
+  useLevel: 0
+  inventoryItemLevelTypeEnum: 0
+  isStack: 0
+  "\u5356\u51FA\u4EF7\u683C": 0
+  itemDesc: Helmet
+  equipPartTypeEnum: 1
+  basicAttributes: []
+  exteriorId: FantasyHeroes.Basic.Armor.CataphractArmor

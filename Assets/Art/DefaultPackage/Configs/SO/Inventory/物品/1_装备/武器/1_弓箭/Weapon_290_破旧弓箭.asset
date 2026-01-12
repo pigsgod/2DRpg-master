@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a36f9f18f24e93349949a25e60ce1db2, type: 3}
+  m_Name: "Weapon_290_\u7834\u65E7\u5F13\u7BAD"
+  m_EditorClassIdentifier: 
+  id: Weapon_290
+  isEnable: 1
+  globalDrop: 1
+  itemIcon: {fileID: 21300000, guid: fb5a6235b2f1e9c40a13def1d0e23505, type: 3}
+  itemName: "\u795E\u79D8\u5F13\u7BAD"
+  inventoryItemTypeEnum: 0
+  useLevel: 0
+  levelTypeEnum: 6
+  isStack: 0
+  "\u5356\u51FA\u4EF7\u683C": 0
+  itemDesc: "\u53EA\u9700\u8981\u4E00\u7BAD\n\u4FBF\u53EF\u6BC1\u5929\u706D\u5730.."
+  equipPartTypeEnum: 0
+  weaponTypeEnum: 2
+  basicAttributes:
+  - attributesEnum: 7
+    value: 500000
+    isPercentage: 0
+  - attributesEnum: 12
+    value: 50
+    isPercentage: 0
+  - attributesEnum: 13
+    value: 80
+    isPercentage: 0
+  - attributesEnum: 18
+    value: 50
+    isPercentage: 0
+  - attributesEnum: 19
+    value: 50
+    isPercentage: 0
+  - attributesEnum: 17
+    value: 50
+    isPercentage: 0
+  specialAttributes: []
+  exteriorId: FantasyHeroes.Basic.Bow.BattleBow

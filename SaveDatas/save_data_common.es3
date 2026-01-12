@@ -1,0 +1,856 @@
+{
+	"PlayerCommonData" : {
+		"__type" : "XiaoBei.Entity.Player.PlayerCommonData,Assembly-CSharp",
+		"value" : {
+			"goldAmount" : {
+				"value" : 537729
+			},
+			"gemAmount" : {
+				"value" : 482896
+			},
+			"AccountWarehouseContainer" : [
+				{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				},{
+					"id" : null,
+					"item" : null,
+					"amount" : 0
+				}
+			]
+		}
+	}
+}
